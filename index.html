@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photogram</title>
+    <style>
+        .container
+        {
+            height: 100vh;
+            width: 100vw;
+            background-color: rgb(228, 226, 223);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .box{
+            display: flex;
+            flex-direction: column;
+            gap: 55px;
+        }
+        button{
+            height: 50px;
+            width: 150px;
+            border-radius: 9px;
+            background-color: #4CAF50;
+            color: white;
+            transition: 0.2s ease-in-out;
+        }
+        button:hover{
+            background-color: #388f3c;
+            transform: scale(1.2);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        a{
+            text-decoration: none;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+        <div class="container">
+            <div class="box">
+                <a href="./create_post.html"><button id="btnpost">CreatePost</button></a>
+                <a href="./feed.html"><button id="feedbtn">Feed</button></a>
+            </div>
+        </div>
+        <script src="script.js"></script>
+</body>
+</html>
